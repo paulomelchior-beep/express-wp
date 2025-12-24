@@ -1,0 +1,7 @@
+{
+  "name": " ExpressWP - Corridas Premium 2",
+  "description": "Plataforma de agendamento de transporte executivo premium com integração direta para atendimento via WhatsApp.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
